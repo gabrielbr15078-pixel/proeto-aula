@@ -1,0 +1,18 @@
+.rowrecepção{
+    color: blueviolet;
+    font-size: 25px;
+    
+}
+.rowlog{
+  width: 90px; 
+  height: auto; 
+}
+.rowdiv {
+  background-color: rgb(46, 44, 44); 
+  color: rgb(92, 17, 17);           
+  margin: 0;
+  padding: 20px;
+  font-family: sans-serif;
+}
+
+
